@@ -1,7 +1,7 @@
 Summary:	A multi-purpose WAVE data processing and reporting utility
 Name:	shntool
 Version:	3.0.10
-Release:	4
+Release:	5
 Url:		http://shnutils.freeshell.org/shntool/
 Source0:	http://shnutils.freeshell.org/shntool/dist/src/%{name}-%{version}.tar.gz
 Group:	Sound
